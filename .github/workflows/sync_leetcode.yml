@@ -16,7 +16,7 @@ jobs:
           github-token: ${{ github.token }}
           leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
           leetcode-session: ${{ secrets.LEETCODE_SESSION }}
-          destination-folder: my-folder
+          destination-folder: solutions
           verbose: true
           commit-header: "[LeetCode Sync]"
-          filename-format: "${language}/${difficulty}/${id}-${title_slug}/${id}-${title_slug}.${ext}"
+          # 에러가 난 filename-format 줄을 일단 지우거나 주석 처리하세요.
