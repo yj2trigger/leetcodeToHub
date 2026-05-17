@@ -19,4 +19,3 @@ jobs:
           destination-folder: solutions
           verbose: true
           commit-header: "[LeetCode Sync]"
-          # 에러가 난 filename-format 줄을 일단 지우거나 주석 처리하세요.
